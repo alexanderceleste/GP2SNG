@@ -2,6 +2,12 @@
 
 A Windows desktop tool that converts [Guitar Pro](https://www.guitar-pro.com/) files into `.sng` charts for [YARG (Yet Another Rhythm Game)](https://yarg.in/).
 
+## NOTICE
+
+***This repo is no longer actively maintained.*** The tool already does what I personally need it to do, and so I will not be making any updates.
+
+However, note that GP2SNG has been forked by JonFdz who is continuing development on his own [here](https://github.com/JonFdz/GP2SNG).
+
 ## Download
 
 Grab the latest `GP2SNG-*-portable.exe` from the [Releases](../../releases) page. It's portable — no installation. Double-click to run.
